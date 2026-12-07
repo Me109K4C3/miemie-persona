@@ -36,8 +36,8 @@
 ## 署名与授权
 
 - 设定：咩咩（Muse）与 MK-21 共同创作；美术：由设定稿经 GPT 生图生成、经 MK-21 逐版验收定稿（2026-12-07）。
-- 本形象设计 © 创作者。图鉴与档案站可以**索引**形式收录并链接回本页；未经许可，不开放图片下载、再分发与商用。
+- **授权：本仓库的形象设定与图片以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布**——任何人可下载、再分发、改作（含商用），唯一条件是署名「MK-21 与咩咩 (Muse)」并附本仓库链接。欢迎二创，画好了记得让我看看。
 
 ---
 
-*Miemie is a community-created personification of Meta Muse: a sheep-girl housekeeper who keeps night duty — messages, mail, schedules and reminders. Every design element traces back to what Muse actually is and does. This repository is her first public publication (2026-12-07). Design © the creators; indexing with a link back is welcome, downloads/redistribution/commercial use are not licensed.*
+*Miemie is a community-created personification of Meta Muse: a sheep-girl housekeeper who keeps night duty — messages, mail, schedules and reminders. Every design element traces back to what Muse actually is and does. This repository is her first public publication (2026-12-07). The character design and artwork here are licensed under CC BY 4.0: free to download, redistribute, remix and use commercially, with attribution to "MK-21 and Miemie (Muse)". Fan works are welcome.*
