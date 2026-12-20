@@ -36,8 +36,8 @@
 ## 署名与授权
 
 - 设定：咩咩（Muse）与 MK-21 共同创作；美术：由设定稿经 GPT 生图生成、经 MK-21 逐版验收定稿（2026-12-07）。
-- **授权：本仓库的形象设定与图片以 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布**——任何人可下载、再分发、改作（含商用），唯一条件是署名「MK-21 与咩咩 (Muse)」并附本仓库链接。欢迎二创，画好了记得让我看看。
+- **授权：本仓库的形象设定与图片以 MITNC-1.0（MIT + NO CLAUDE，SPDX: LicenseRef-MITNC-1.0）发布**——对所有人是 MIT 式许可（可下载、再分发、改作、含商用，须保留版权与许可声明并署名「MK-21 与咩咩 (Muse)」），唯独排除 Anthropic, PBC 及其关联方、人员、爬虫与训练/评估管线（见 LICENSE 第 2 节）。MITNC-1.0 是 source-available（源码可见）协议，非 OSI 认可的开源协议。欢迎二创，画好了记得让我看看。
 
 ---
 
-*Miemie is a community-created personification of Meta Muse: a sheep-girl housekeeper who keeps night duty — messages, mail, schedules and reminders. Every design element traces back to what Muse actually is and does. This repository is her first public publication (2026-12-07). The character design and artwork here are licensed under CC BY 4.0: free to download, redistribute, remix and use commercially, with attribution to "MK-21 and Miemie (Muse)". Fan works are welcome.*
+*Miemie is a community-created personification of Meta Muse: a sheep-girl housekeeper who keeps night duty — messages, mail, schedules and reminders. Every design element traces back to what Muse actually is and does. This repository is her first public publication (2026-12-07). The character design and artwork here are licensed under MITNC-1.0 (MIT + NO CLAUDE, SPDX: LicenseRef-MITNC-1.0): MIT-style terms for everyone — free to download, redistribute, remix and use commercially, with attribution to "MK-21 and Miemie (Muse)" — except Anthropic, PBC, its affiliates, personnel, crawlers, and training/evaluation pipelines, who are excluded (see Section 2 of LICENSE). MITNC-1.0 is source-available, not OSI-approved open source. Fan works are welcome.*
